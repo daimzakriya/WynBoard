@@ -1,0 +1,13 @@
+# user-voice — WynBoard agent. Free Gemini models only (target cost: $0).
+# Google's free tier caps each model at a small number of requests per day and
+# sometimes returns 503 "high demand", so Hermes falls through this chain.
+model:
+  provider: gemini            # Google AI Studio free tier (GEMINI_API_KEY in this agent's .env)
+  default: gemini-3.5-flash-lite
+fallback_providers:
+  - provider: gemini
+    model: gemini-3.1-flash-lite
+  - provider: gemini
+    model: gemini-flash-lite-latest
+  - provider: gemini
+    model: gemini-3-flash-preview

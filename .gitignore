@@ -1,0 +1,29 @@
+# Never commit secrets
+.env
+*.env
+gemini-key.txt
+
+# Obsidian: per-device UI state and downloaded plugin code
+vault/.obsidian/workspace*.json
+vault/.obsidian/plugins/
+vault/.obsidian/cache
+vault/.trash/
+
+# Bridge runtime state
+vault/.wynboard/
+
+# Target repos (cloned by setup)
+workspaces/
+
+# Local helper scripts and logs from setting this machine up
+*-log.txt
+apply-fix.*
+load-key.*
+model-test.*
+status.*
+wsl-check.*
+WynBoard.zip
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,17 @@
+name: builder
+version: 1.0.0
+description: "WynBoard agent 1: plans and builds. Turns a rough spec into a plan, asks questions, opens a PR, hands to Reviewer."
+hermes_requires: ">=0.12.0"
+author: "Daim Zakriya"
+license: "MIT"
+env_requires:
+  - name: GEMINI_API_KEY
+    description: "Free Google AI Studio key (https://aistudio.google.com/apikey). Free tier, no billing."
+    required: true
+  - name: OPENROUTER_API_KEY
+    description: "Optional free OpenRouter key, used only as a fallback on :free models."
+    required: false
+    default: ""
+  - name: GH_TOKEN
+    description: "GitHub token for this agent's gh CLI (repo scope). Free. Or run `gh auth login` with GH_CONFIG_DIR set in this agent's .env."
+    required: true
